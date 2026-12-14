@@ -1,0 +1,148 @@
+<section class="my-work" id="work">
+
+    <div class="container">
+
+        <div class="my-work-header">
+
+            <h2 appScrollReveal="blur">
+                MY <span class="second-word">WORK</span>
+            </h2>
+
+            <p appScrollReveal="fade-up">
+                From research and wireframes to pixel-perfect UI
+                and production-ready front-end code —
+                here's where that work lives.
+            </p>
+
+        </div>
+
+
+        <div class="work-grid">
+
+            <!-- CARD 1 -->
+            <div class="work-card" appTilt appScrollReveal="fade-up" [revealDelay]="0">
+
+                <div class="work-card-image">
+
+                    <span class="project-count">
+                        <span [appCountUp]="15">15</span>+ PROJECTS
+                    </span>
+
+                    <img
+                        src="assets/images/uiux-bg.png"
+                        alt="UI UX Design"
+                    >
+
+                </div>
+
+                <div class="work-card-content">
+
+                    <h3>UI/UX DESIGN</h3>
+
+                    <p>
+                        User-centered digital experiences
+                        designed around real user needs.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>Research</span>
+                        <span>Wireframe</span>
+                        <span>Prototype</span>
+                    </div>
+
+                    <a href="javascript:void(0)" appMagnetic="0.2" class="view-project" (click)="showFilteredWork('figma')">
+                        View Projects
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARD 2 -->
+            <div class="work-card" appTilt appScrollReveal="fade-up" [revealDelay]="140">
+
+                <div class="work-card-image">
+
+                    <span class="project-count">
+                        <span [appCountUp]="8">8</span>+ PROJECTS
+                    </span>
+
+                    <img
+                        src="assets/images/uideveloper-bg.png"
+                        alt="UI Development"
+                    >
+
+                </div>
+
+                <div class="work-card-content">
+
+                    <h3>UI DEVELOPMENT</h3>
+
+                    <p>
+                        Turning interface designs into
+                        responsive web experiences.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>Angular</span>
+                    </div>
+
+                    <a href="javascript:void(0)" appMagnetic="0.2" class="view-project" (click)="showFilteredWork('html')">
+                        View Projects
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- CARD 3 -->
+            <div class="work-card" appTilt appScrollReveal="fade-up" [revealDelay]="280">
+
+                <div class="work-card-image">
+
+                    <span class="project-count">
+                        <span [appCountUp]="30">30</span>+ DESIGNS
+                    </span>
+
+                    <img
+                        src="assets/images/graphicdesign-bg.png"
+                        alt="Graphic Design"
+                    >
+
+                </div>
+
+                <div class="work-card-content">
+
+                    <h3>GRAPHIC DESIGN</h3>
+
+                    <p>
+                        Visual identities, branding and
+                        creative communication.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>Branding</span>
+                        <span>Social Media</span>
+                        <span>Visual Design</span>
+                    </div>
+
+                    <a href="javascript:void(0)" appMagnetic="0.2" class="view-project" (click)="showFilteredWork('photoshop')">
+                        View Projects
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+

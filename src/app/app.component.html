@@ -1,0 +1,9 @@
+<app-preloader></app-preloader>
+<app-scroll-progress></app-scroll-progress>
+<app-cursor-follower></app-cursor-follower>
+
+<app-navbar></app-navbar>
+
+<div [@routeAnimations]="prepareRoute(outlet)">
+  <router-outlet #outlet="outlet"></router-outlet>
+</div>

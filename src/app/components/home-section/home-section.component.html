@@ -1,0 +1,48 @@
+<section id="home" class="templatemo-home" (pointermove)="onPointerMove($event)">
+  <!-- animated backdrop: drifting aurora blobs, grid and floating particles -->
+  <div class="hero-fx" aria-hidden="true">
+    <span class="aurora aurora-1"></span>
+    <span class="aurora aurora-2"></span>
+    <span class="aurora aurora-3"></span>
+    <span class="hero-grid"></span>
+    @for (p of particles; track p) {
+      <span class="particle" [style.--i]="p"></span>
+    }
+  </div>
+
+  <div class="container">
+    <div class="row">
+      <div class="col-md-2 col-sm-1"></div>
+      <div class="col-md-12 col-sm-12">
+        <div class="name-contant">
+          <div class="overlay"></div>
+          <p class="hero-eyebrow hero-stagger" style="--d: 0">
+            <span class="status-dot"></span> Available for new projects
+          </p>
+          <h1 class="tm-home-title"><strong appSplitText splitHero>Srinivasan G</strong></h1>
+          <h2 class="tm-home-subtitle hero-stagger" style="--d: 450">
+            <span class="google-gradient" [appTypewriter]="roles">UI/UX Designer &amp; UI Developer</span><span class="type-caret"></span>
+          </h2>
+          <p class="hero-stagger" style="--d: 600">
+            I am a professional <strong>UX Designer</strong> and <strong>UI Developer</strong> creating
+            modern and responsive designs for <strong>Web</strong><br />
+            and <strong>Mobile</strong>. Let us work together. Thank you.
+          </p>
+          <div class="btn-grp hero-stagger" style="--d: 750">
+            <a appMagnetic href="assets/images/resume/Srinivasan_G_UIUX_Designer.pdf" download="Srinivasan_G_UIUX_Designer_Resume.pdf"
+              class="btn btn-primary mr-2 btn-shine">
+              <i class="fa-solid fa-download"></i>
+              Download Resume
+            </a>
+            <a appMagnetic href="javascript:void(0)" class="btn btn-default smoothScroll tm-view-more-btn" (click)="goToWork()">Let's Begin<i class="fa-solid fa-angles-down bounce-down"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-2 col-sm-1"></div>
+    </div>
+  </div>
+
+  <a class="scroll-cue hero-stagger" style="--d: 1000" href="javascript:void(0)" (click)="goToWork()" aria-label="Scroll down">
+    <span class="scroll-cue-mouse"><span></span></span>
+  </a>
+</section>
