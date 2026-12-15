@@ -622,7 +622,7 @@ hr {
 
 /* START CONTACT */
 .tm-contact {
-  background-image: url(./assets/images/footer-bg1.png);
+  /* background-image: url(./assets/images/footer-bg1.png); */
   text-align: center;
   padding-top: 80px;
   padding-bottom: 40px;
@@ -967,7 +967,7 @@ hr{
     box-shadow: 0 0 8px rgba(139, 44, 255, 0.6);
 }
 .intro{
-  margin-top:30px;
+  /* margin-top:30px; */
   font-size:14px;
   color:#67635e;
 }

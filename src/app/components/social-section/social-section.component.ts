@@ -18,7 +18,7 @@ interface SocialLink {
 })
 export class SocialSectionComponent {
   readonly links: SocialLink[] = [
-    { cssClass: 'facebook', icon: 'fa-brands fa-whatsapp', eyebrow: 'Follow me on', title: 'Social Facebook', href: 'https://wa.me/916374857112' },
+    { cssClass: 'facebook', icon: 'fa-brands fa-whatsapp', eyebrow: 'Follow me on', title: 'Social Whatsapp', href: 'https://wa.me/916374857112' },
     { cssClass: 'Linkedin', icon: 'fa-brands fa-linkedin-in', eyebrow: 'Contact me on', title: 'Social Linkedin', href: 'https://www.linkedin.com/in/srini-uiux/' },
     { cssClass: 'Behance', icon: 'fa-brands fa-square-behance', eyebrow: 'Get to Touch', title: 'Social Behance', href: 'https://www.behance.net/design-srinivasan' },
   ];
