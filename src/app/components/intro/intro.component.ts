@@ -52,6 +52,13 @@ import { MotionService } from '../../services/motion.service';
     @keyframes push{from{transform:scale(1)}to{transform:scale(1.08)}}
     @media(max-width:760px){.photo,.ring{width:55vw}.text{bottom:6vh;max-width:90vw}.big{top:10vh}}
     .intro{margin:0;position:fixed;inset:0; ...rest unchanged... }
+    @media(max-width:760px){
+  .big{left:0;right:0;top:8vh;text-align:center;font-size:13vw;transform-origin:50% 50%}
+  .big::after{right:0}
+  .photo,.ring{width:55vw;left:0;right:0;margin:0 auto}
+  .text{left:0;right:0;top:24vh;bottom:auto;max-width:100%;padding:0 5vw;text-align:center}
+  .chips{justify-content:center}
+}
  `],
 })
 export class IntroComponent implements OnInit {
